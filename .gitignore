@@ -1,0 +1,24 @@
+# ROS / MoveIt 临时文件
+build/
+install/
+log/
+*.bag
+*.db
+
+# Python / editor
+__pycache__/
+*.pyc
+*.swp
+.vscode/
+.DS_Store
+
+# node / packaging
+node_modules/
+dist/
+
+
+# ...existing code...
+# 忽略 lerobot 实际内容，但允许占位文件 README.md 被跟踪
+lerobot-0.3.3/*
+!lerobot-0.3.3/README.md
+# ...existing code...

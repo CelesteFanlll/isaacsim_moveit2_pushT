@@ -1,0 +1,8 @@
+
+启动moveit2 ros2 launch ur5_moveit_config demo.launch.py
+发布障碍物场景 ros2 run ur5_isaac_table_collision ur5_table_collision_node 
+
+启动issacSim 导入pushT场景 开始播放
+get_pose.py脚本用于获取法兰盘位置信息
+
+data_collection.py 用于采集lerobot格式的数据 目前还有点小bug需要修改

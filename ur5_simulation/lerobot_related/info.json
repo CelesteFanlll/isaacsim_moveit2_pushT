@@ -1,0 +1,26 @@
+{
+  "name": "lerobot_related_dataset",
+  "version": "1.0",
+  "description": "",
+  "created_at": "2026-02-25T06:14:44.387078Z",
+  "generator": "make_info.py",
+  "num_episodes": 5,
+  "total_frames": 251,
+  "episode_stats": {
+    "mean_length": 50.2,
+    "min_length": 29,
+    "max_length": 58
+  },
+  "chunks": [
+    {
+      "name": "chunk_000",
+      "path": "../src/data_collection/scripts/collected_data/data/chunk_000",
+      "episodes": 5
+    }
+  ],
+  "stats_summary": {
+    "next.reward": {
+      "mean": 0.0
+    }
+  }
+}
